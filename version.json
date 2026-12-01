@@ -1,1 +1,1 @@
-{"version": "6.45.0", "build": 139, "notes": "AI through your GRIDLINE account: signed-in users no longer need their own Anthropic key (once the ai function is deployed)", "rollback": false}
+{"version": "6.46.0", "build": 140, "notes": "Snap on the phone bar, snag pins on drawings, snag stages (open, with the sub, ready to inspect, closed) and priority", "rollback": false}
