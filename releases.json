@@ -1,5 +1,12 @@
 [
  {
+  "version": "6.45.0",
+  "build": 139,
+  "notes": "AI through your GRIDLINE account: signed-in users no longer need their own Anthropic key (once the ai function is deployed)",
+  "date": "1 Dec 2026",
+  "sha": "pending"
+ },
+ {
   "version": "6.44.0",
   "build": 138,
   "notes": "Today list on the dashboard: everything waiting across every job, your move or theirs; RFIs that could cost offer an early warning",
