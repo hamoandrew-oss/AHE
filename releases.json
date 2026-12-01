@@ -1,5 +1,12 @@
 [
  {
+  "version": "6.43.0",
+  "build": 137,
+  "notes": "Smoother and phone-ready: saves after a pause, faster planner, phone menu, 20% smaller app",
+  "date": "1 Dec 2026",
+  "sha": "pending"
+ },
+ {
   "version": "6.42.2",
   "build": 136,
   "notes": "Take-off import reads the Gridline template: Qty column respected, short tabs imported",

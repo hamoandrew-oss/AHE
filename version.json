@@ -1,1 +1,1 @@
-{"version": "6.42.2", "build": 136, "notes": "Take-off import reads the Gridline template: Qty column respected, short tabs imported", "rollback": false}
+{"version": "6.43.0", "build": 137, "notes": "Smoother and phone-ready: saves after a pause, faster planner, phone menu, 20% smaller app", "rollback": false}
