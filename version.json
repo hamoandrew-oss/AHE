@@ -1,1 +1,1 @@
-{"version": "6.47.0", "build": 141, "notes": "Red line sections: split a job's red lines by designer or site, each with the same layout, figures and PDF", "rollback": false}
+{"version": "6.48.0", "build": 142, "notes": "Desktop app: install GRIDLINE from Edge or Chrome so it gets its own window, desktop and Start menu icon, and opens with no signal", "rollback": false}
