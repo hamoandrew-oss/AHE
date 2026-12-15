@@ -1,1 +1,1 @@
-{"version": "6.49.0", "build": 143, "notes": "Opens without the server: if there's no signal or the server is down, GRIDLINE starts from the jobs on this device with an Offline banner, and syncs when it's back", "rollback": false}
+{"version": "6.50.0", "build": 144, "notes": "Redesign finished: goods-in against the parts list, RAMS sign-on with signatures and a cabin QR poster, Snap for snags, NCRs and deliveries, NCR priority, a snag board, failed tests raise snags, in/out of scope on EWs and CEs", "rollback": false}
