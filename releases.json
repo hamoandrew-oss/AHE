@@ -1,5 +1,12 @@
 [
  {
+  "version": "6.49.0",
+  "build": 143,
+  "notes": "Opens without the server: if there's no signal or the server is down, GRIDLINE starts from the jobs on this device with an Offline banner, and syncs when it's back",
+  "date": "15 Dec 2026",
+  "sha": "pending"
+ },
+ {
   "version": "6.48.0",
   "build": 142,
   "notes": "Desktop app: install GRIDLINE from Edge or Chrome so it gets its own window, desktop and Start menu icon, and opens with no signal",
